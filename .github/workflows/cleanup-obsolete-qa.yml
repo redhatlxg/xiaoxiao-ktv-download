@@ -1,0 +1,30 @@
+name: One-time cleanup of obsolete KTV QA releases
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/cleanup-obsolete-qa.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  remove-obsolete-prereleases:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Delete 1.9.18–1.9.20 QA releases and tags
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          repo="${GITHUB_REPOSITORY}"
+          for release_id in 481592450 481647910 481664955 481759268 481700824 481730775; do
+            echo "Deleting release ${release_id}"
+            gh api --method DELETE "repos/${repo}/releases/${release_id}"
+          done
+          for tag in             singer-qa-cef881ebe09f             singer-qa-5504c69f3b51             singer-qa-3ec6eca57edb             qa-ce3d15dae45b             qa-b5046d5f8cef             qa-5d78ef025140; do
+            echo "Deleting tag ${tag}"
+            gh api --method DELETE "repos/${repo}/git/refs/tags/${tag}"
+          done
