@@ -1,13 +1,13 @@
 {
   "available": true,
-  "version": "1.9.21",
-  "versionCode": 101,
-  "title": "晓晓呀 KTV v1.9.21",
-  "apkUrl": "https://github.com/redhatlxg/xiaoxiao-ktv-download/releases/download/v1.9.21/xiaoxiao-ktv-release.apk",
+  "version": "1.9.24",
+  "versionCode": 104,
+  "title": "晓晓呀 KTV v1.9.24",
+  "apkUrl": "https://github.com/redhatlxg/xiaoxiao-ktv-download/releases/download/v1.9.24/xiaoxiao-ktv-release.apk",
   "apkName": "xiaoxiao-ktv-release.apk",
-  "sha256": "068d5cc737c939328938977419bb7f16fe85964ba7e40b1b405971d9d7e0caf8",
-  "mobileApkUrl": "https://github.com/redhatlxg/xiaoxiao-ktv-download/releases/download/v1.9.21/xiaoxiao-ktv-mobile-license.apk",
+  "sha256": "5fda62c431b32d8015b5e39d7ecf9ca2ae0186ec0349012a5511faba38bd5e6e",
+  "mobileApkUrl": "https://github.com/redhatlxg/xiaoxiao-ktv-download/releases/download/v1.9.24/xiaoxiao-ktv-mobile-license.apk",
   "mobileApkName": "xiaoxiao-ktv-mobile-license.apk",
-  "mobileApkSha256": "fa69f348f00d4b6e4437c7ff7029aa8964eaf5c7f9f1710cca9ca25e9abb9eaf",
-  "releaseNotes": "晓晓呀 KTV v1.9.21 离线短码正式签名版。电视端 versionCode 101。电视端和手机授权工具均已通过 APK 签名校验，并与 v1.6.8 正式版证书核对一致。源码提交：95e2959f8a121fb657fb524aff443d8a018dabb3。电视端 SHA-256：068d5cc737c939328938977419bb7f16fe85964ba7e40b1b405971d9d7e0caf8。手机授权工具 SHA-256：fa69f348f00d4b6e4437c7ff7029aa8964eaf5c7f9f1710cca9ca25e9abb9eaf。"
+  "mobileApkSha256": "617ee10b32c6cd1b09767d3a9f244db23b4a87e3be7decbe24957a6f73db7d38",
+  "releaseNotes": "晓晓呀 KTV v1.9.24 离线短码正式签名版。电视端 versionCode 104。电视端和手机授权工具均已通过 APK 签名校验，并与 v1.6.8 正式版证书核对一致。源码提交：0a3fc0f3c1d60df5c99a05999f73941b55be891c。电视端 SHA-256：5fda62c431b32d8015b5e39d7ecf9ca2ae0186ec0349012a5511faba38bd5e6e。手机授权工具 SHA-256：617ee10b32c6cd1b09767d3a9f244db23b4a87e3be7decbe24957a6f73db7d38。"
 }
