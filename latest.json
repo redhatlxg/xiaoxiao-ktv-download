@@ -1,10 +1,10 @@
 {
   "available": true,
-  "version": "1.9.31",
-  "versionCode": 111,
-  "title": "晓晓呀 KTV v1.9.31",
-  "apkUrl": "https://github.com/redhatlxg/xiaoxiao-ktv-download/releases/download/v1.9.31/xiaoxiao-ktv-release.apk",
+  "version": "1.9.33",
+  "versionCode": 113,
+  "title": "晓晓呀 KTV v1.9.33",
+  "apkUrl": "https://github.com/redhatlxg/xiaoxiao-ktv-download/releases/download/v1.9.33/xiaoxiao-ktv-release.apk",
   "apkName": "xiaoxiao-ktv-release.apk",
-  "sha256": "f0659a1c5c9735986ec1e96d0d7aa779027962d093aab6344aa1635b3a5c0d91",
-  "releaseNotes": "晓晓呀 KTV v1.9.31（versionCode 111）：扫码点歌二维码只在全屏 MV 内显示；全屏 MV 控制条「点歌」直达整屏歌名点歌墙；包含 U 盘/移动硬盘下载修复、20 秒无操作自动返回 MV、强制伴奏、手机扫码点歌页改版（整首歌词/强制伴奏）、MV 控制条紧凑自适应、修复微信扫码点歌页自动退出。本版与 v1.9.30 同签名，可直接覆盖升级；v1.9.29 及更早版本因证书不同需先记下授权短码、卸载旧版后安装。电视端 SHA-256：f0659a1c5c9735986ec1e96d0d7aa779027962d093aab6344aa1635b3a5c0d91"
+  "sha256": "45ea57346fd9f92d1ecad228fa3a6b863ed732fa8ecd71562560ee8fa027e098",
+  "releaseNotes": "晓晓呀 KTV v1.9.33（versionCode 113）：修复所有点歌模块无法进入/打开失败（点歌入口无限递归栈溢出）；点歌入口异常兜底并弹堆栈提示，新增全局闪退日志与下次启动异常提示；包含全屏 MV 扫码二维码、MV 内点歌直达整屏歌名点歌、U盘/移动硬盘下载、20秒回 MV、强制伴奏、手机扫码点歌页改版与整首歌词、控制条自适应、微信扫码掉线修复。本版与 v1.9.30/v1.9.31 同签名，可直接覆盖升级；v1.9.29 及更早版本因证书不同需先卸载旧版再安装。电视端 SHA-256：45ea57346fd9f92d1ecad228fa3a6b863ed732fa8ecd71562560ee8fa027e098"
 }
