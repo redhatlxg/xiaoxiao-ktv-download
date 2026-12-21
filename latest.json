@@ -1,10 +1,10 @@
 {
   "available": true,
-  "version": "1.9.33",
-  "versionCode": 113,
-  "title": "晓晓呀 KTV v1.9.33",
-  "apkUrl": "https://github.com/redhatlxg/xiaoxiao-ktv-download/releases/download/v1.9.33/xiaoxiao-ktv-release.apk",
+  "version": "1.9.35",
+  "versionCode": 115,
+  "title": "晓晓呀 KTV v1.9.35（最终正式版）",
+  "apkUrl": "https://github.com/redhatlxg/xiaoxiao-ktv-download/releases/download/v1.9.35/xiaoxiao-ktv-release.apk",
   "apkName": "xiaoxiao-ktv-release.apk",
-  "sha256": "45ea57346fd9f92d1ecad228fa3a6b863ed732fa8ecd71562560ee8fa027e098",
-  "releaseNotes": "晓晓呀 KTV v1.9.33（versionCode 113）：修复所有点歌模块无法进入/打开失败（点歌入口无限递归栈溢出）；点歌入口异常兜底并弹堆栈提示，新增全局闪退日志与下次启动异常提示；包含全屏 MV 扫码二维码、MV 内点歌直达整屏歌名点歌、U盘/移动硬盘下载、20秒回 MV、强制伴奏、手机扫码点歌页改版与整首歌词、控制条自适应、微信扫码掉线修复。本版与 v1.9.30/v1.9.31 同签名，可直接覆盖升级；v1.9.29 及更早版本因证书不同需先卸载旧版再安装。电视端 SHA-256：45ea57346fd9f92d1ecad228fa3a6b863ed732fa8ecd71562560ee8fa027e098"
+  "sha256": "43ae07d010d0e5f27e9de7c7b705b0ff449eb3387aa851af0eb3d5f2114819ba",
+  "releaseNotes": "晓晓呀 KTV v1.9.35（versionCode 115，最终正式版）：修复 OPPO 等设备把系统内部只读挂载误判为 U 盘导致点歌总弹“U 盘写入需要系统授权/只读挂载”的问题（真实 U 盘/SD 卡仍正常识别）；修复已点歌曲“删除”、各点歌页“点歌”与歌星卡片点击被播放器透明触摸层拦截而误返回全屏 MV 的问题；包含 v1.9.33 点歌模块打开失败/栈溢出修复、异常兜底与闪退日志；包含全屏 MV 扫码二维码、MV 内点歌直达整屏歌名点歌、U盘/移动硬盘下载、20秒回MV、强制伴奏、手机扫码点歌页改版与整首歌词、控制条自适应、微信扫码掉线修复。本版与 v1.9.30/v1.9.31/v1.9.33 同签名，可直接覆盖升级；v1.9.29 及更早版本因证书不同需先卸载旧版再安装。电视端 SHA-256：43ae07d010d0e5f27e9de7c7b705b0ff449eb3387aa851af0eb3d5f2114819ba"
 }
