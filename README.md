@@ -9,7 +9,7 @@
 
 ## 当前状态
 
-最新正式版本：**v1.9.31（versionCode 111）**，发布页：<https://github.com/redhatlxg/xiaoxiao-ktv-download/releases/tag/v1.9.31>。
+最新正式版本：**v1.9.33（versionCode 113）**，发布页：<https://github.com/redhatlxg/xiaoxiao-ktv-download/releases/tag/v1.9.33>。
 
 - 下载 `xiaoxiao-ktv-release.apk`，SHA-256 见 `SHA256SUMS.txt` 与 `latest.json`。
 - 应用内更新会读取根目录 `latest.json` 自动检查新版本。
