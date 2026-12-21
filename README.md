@@ -9,7 +9,11 @@
 
 ## 当前状态
 
-暂未发布经过验证的正式 APK。请勿从其他来源下载冒充本项目的安装包。
+最新正式版本：**v1.9.31（versionCode 111）**，发布页：<https://github.com/redhatlxg/xiaoxiao-ktv-download/releases/tag/v1.9.31>。
+
+- 下载 `xiaoxiao-ktv-release.apk`，SHA-256 见 `SHA256SUMS.txt` 与 `latest.json`。
+- 应用内更新会读取根目录 `latest.json` 自动检查新版本。
+- 本仓库仅分发电视端安装包，不包含源代码及授权工具。请勿从其他来源下载冒充本项目的安装包。
 
 ## 安装与安全
 
