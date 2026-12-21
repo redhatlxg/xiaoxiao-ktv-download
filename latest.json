@@ -6,8 +6,5 @@
   "apkUrl": "https://github.com/redhatlxg/xiaoxiao-ktv-download/releases/download/v1.9.30/xiaoxiao-ktv-release.apk",
   "apkName": "xiaoxiao-ktv-release.apk",
   "sha256": "cc0cd0d2ee03024b6308ebc93b06d14296736320999db20179095b89f22bf129",
-  "mobileApkUrl": "https://github.com/redhatlxg/xiaoxiao-ktv-download/releases/download/v1.9.30/xiaoxiao-ktv-mobile-license.apk",
-  "mobileApkName": "xiaoxiao-ktv-mobile-license.apk",
-  "mobileApkSha256": "f8405b3f65abc09c6b6db3dab3a1d37a31c4b117c76d2376f56fc60477b2bf72",
-  "releaseNotes": "晓晓呀 KTV v1.9.30（versionCode 110）：U盘/移动硬盘下载修复、20秒无操作自动返回MV、强制伴奏、手机扫码点歌页改版（整首歌词/强制伴奏）、MV全屏控制条紧凑自适应、修复微信扫码点歌页自动退出。注意：本版使用新的发布签名证书（证书SHA-256 83b5dc1cf20e38dfb8e0b5a92d39b98a4ed04435720d45aad08e94793d048d54），与旧版官方签名不同，不能直接覆盖安装，请先记下授权短码并卸载旧版再安装；之后同证书版本可正常覆盖升级。电视端SHA-256：cc0cd0d2ee03024b6308ebc93b06d14296736320999db20179095b89f22bf129。手机授权工具SHA-256：f8405b3f65abc09c6b6db3dab3a1d37a31c4b117c76d2376f56fc60477b2bf72。"
+  "releaseNotes": "晓晓呀 KTV v1.9.30（versionCode 110）：U盘/移动硬盘下载修复、20秒无操作自动返回MV、强制伴奏、手机扫码点歌页改版（整首歌词/强制伴奏）、MV全屏控制条紧凑自适应、修复微信扫码点歌页自动退出。注意：本版使用新的发布签名证书（证书SHA-256 83b5dc1cf20e38dfb8e0b5a92d39b98a4ed04435720d45aad08e94793d048d54），与旧版官方签名不同，不能直接覆盖安装，请先记下授权短码并卸载旧版再安装；之后同证书版本可正常覆盖升级。电视端SHA-256：cc0cd0d2ee03024b6308ebc93b06d14296736320999db20179095b89f22bf129。"
 }
