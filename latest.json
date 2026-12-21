@@ -1,10 +1,10 @@
 {
   "available": true,
-  "version": "1.9.30",
-  "versionCode": 110,
-  "title": "晓晓呀 KTV v1.9.30",
-  "apkUrl": "https://github.com/redhatlxg/xiaoxiao-ktv-download/releases/download/v1.9.30/xiaoxiao-ktv-release.apk",
+  "version": "1.9.31",
+  "versionCode": 111,
+  "title": "晓晓呀 KTV v1.9.31",
+  "apkUrl": "https://github.com/redhatlxg/xiaoxiao-ktv-download/releases/download/v1.9.31/xiaoxiao-ktv-release.apk",
   "apkName": "xiaoxiao-ktv-release.apk",
-  "sha256": "cc0cd0d2ee03024b6308ebc93b06d14296736320999db20179095b89f22bf129",
-  "releaseNotes": "晓晓呀 KTV v1.9.30（versionCode 110）：U盘/移动硬盘下载修复、20秒无操作自动返回MV、强制伴奏、手机扫码点歌页改版（整首歌词/强制伴奏）、MV全屏控制条紧凑自适应、修复微信扫码点歌页自动退出。注意：本版使用新的发布签名证书（证书SHA-256 83b5dc1cf20e38dfb8e0b5a92d39b98a4ed04435720d45aad08e94793d048d54），与旧版官方签名不同，不能直接覆盖安装，请先记下授权短码并卸载旧版再安装；之后同证书版本可正常覆盖升级。电视端SHA-256：cc0cd0d2ee03024b6308ebc93b06d14296736320999db20179095b89f22bf129。"
+  "sha256": "f0659a1c5c9735986ec1e96d0d7aa779027962d093aab6344aa1635b3a5c0d91",
+  "releaseNotes": "晓晓呀 KTV v1.9.31（versionCode 111）：扫码点歌二维码只在全屏 MV 内显示；全屏 MV 控制条「点歌」直达整屏歌名点歌墙；包含 U 盘/移动硬盘下载修复、20 秒无操作自动返回 MV、强制伴奏、手机扫码点歌页改版（整首歌词/强制伴奏）、MV 控制条紧凑自适应、修复微信扫码点歌页自动退出。本版与 v1.9.30 同签名，可直接覆盖升级；v1.9.29 及更早版本因证书不同需先记下授权短码、卸载旧版后安装。电视端 SHA-256：f0659a1c5c9735986ec1e96d0d7aa779027962d093aab6344aa1635b3a5c0d91"
 }
