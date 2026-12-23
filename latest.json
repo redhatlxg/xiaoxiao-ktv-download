@@ -1,10 +1,10 @@
 {
   "available": true,
-  "version": "1.9.35",
-  "versionCode": 115,
-  "title": "晓晓呀 KTV v1.9.35（最终正式版）",
-  "apkUrl": "https://github.com/redhatlxg/xiaoxiao-ktv-download/releases/download/v1.9.35/xiaoxiao-ktv-release.apk",
+  "version": "1.9.39",
+  "versionCode": 119,
+  "title": "晓晓呀 KTV v1.9.39（最终正式版）",
+  "apkUrl": "https://github.com/redhatlxg/xiaoxiao-ktv-download/releases/download/v1.9.39/xiaoxiao-ktv-release.apk",
   "apkName": "xiaoxiao-ktv-release.apk",
-  "sha256": "43ae07d010d0e5f27e9de7c7b705b0ff449eb3387aa851af0eb3d5f2114819ba",
-  "releaseNotes": "晓晓呀 KTV v1.9.35（versionCode 115，最终正式版）：修复 OPPO 等设备把系统内部只读挂载误判为 U 盘导致点歌总弹“U 盘写入需要系统授权/只读挂载”的问题（真实 U 盘/SD 卡仍正常识别）；修复已点歌曲“删除”、各点歌页“点歌”与歌星卡片点击被播放器透明触摸层拦截而误返回全屏 MV 的问题；包含 v1.9.33 点歌模块打开失败/栈溢出修复、异常兜底与闪退日志；包含全屏 MV 扫码二维码、MV 内点歌直达整屏歌名点歌、U盘/移动硬盘下载、20秒回MV、强制伴奏、手机扫码点歌页改版与整首歌词、控制条自适应、微信扫码掉线修复。本版与 v1.9.30/v1.9.31/v1.9.33 同签名，可直接覆盖升级；v1.9.29 及更早版本因证书不同需先卸载旧版再安装。电视端 SHA-256：43ae07d010d0e5f27e9de7c7b705b0ff449eb3387aa851af0eb3d5f2114819ba"
+  "sha256": "f43b74e7c889fa4b5d4fdfda68640110fd7123905fd6b224d1cca389ab8f8792",
+  "releaseNotes": "晓晓呀 KTV v1.9.39（versionCode 119，最终正式版）：取消扫码支付，授权弹窗不再出现扫码付费/收款二维码/付款服务器入口，保留 24 位激活码离线激活；歌曲检索提速：搜索查询可取消、连续输入丢弃过期排队请求、关闭关键词检索下一页预取、输入防抖缩短（280/350ms→150ms）、歌手关键词查询改写为歌手→关系表→歌曲；保留遥控器全页面方向键/确认键全局导航、歌星分类/欧美日韩标签修复、U 盘误判与点歌墙误返回 MV 修复、点歌入口栈溢出修复与闪退日志、全屏 MV 扫码二维码与 MV 内直达整屏歌名点歌、U 盘/移动硬盘下载、20 秒回 MV、强制伴奏、手机扫码点歌页改版与整首歌词、MV 全屏控制条自适应、微信扫码掉线修复。本版与 v1.9.30/v1.9.31/v1.9.33/v1.9.35 同签名，可直接覆盖升级；v1.9.29 及更早版本因证书不同请先卸载旧版再安装。电视端 SHA-256：f43b74e7c889fa4b5d4fdfda68640110fd7123905fd6b224d1cca389ab8f8792"
 }
