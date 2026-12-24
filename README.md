@@ -9,7 +9,7 @@
 
 ## 当前状态
 
-最新正式版本（最终正式版）：**v1.9.39（versionCode 119）**，发布页：<https://github.com/redhatlxg/xiaoxiao-ktv-download/releases/tag/v1.9.39>。
+最新正式版本（最终正式版）：**v1.9.44（versionCode 124）**，发布页：<https://github.com/redhatlxg/xiaoxiao-ktv-download/releases/tag/v1.9.44>。
 
 - 下载 `xiaoxiao-ktv-release.apk`，SHA-256 见 `SHA256SUMS.txt` 与 `latest.json`。
 - 应用内更新会读取根目录 `latest.json` 自动检查新版本。
@@ -18,4 +18,4 @@
 
 ## 安装与安全
 
-安装前请确认版本说明与 SHA-256 校验值。与 v1.9.30 / v1.9.31 / v1.9.33 / v1.9.35 使用相同签名证书，可直接覆盖升级；v1.9.29 及更早版本证书不同，需先卸载旧版再安装。软件许可不自动包含歌曲、MV、伴奏、歌词或曲库内容的版权授权。
+安装前请确认版本说明与 SHA-256 校验值。与 v1.9.30 / v1.9.31 / v1.9.33 / v1.9.35 / v1.9.39 使用相同签名证书，可直接覆盖升级；v1.9.29 及更早版本证书不同，需先卸载旧版再安装。软件许可不自动包含歌曲、MV、伴奏、歌词或曲库内容的版权授权。
