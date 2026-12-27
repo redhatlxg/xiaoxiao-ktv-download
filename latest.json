@@ -1,10 +1,16 @@
 {
   "available": true,
-  "version": "1.9.46",
-  "versionCode": 126,
-  "title": "晓晓呀 KTV v1.9.46（正式版）",
-  "apkUrl": "https://github.com/redhatlxg/xiaoxiao-ktv-download/releases/download/v1.9.46/xiaoxiao-ktv-release.apk",
+  "version": "1.9.47",
+  "versionCode": 127,
+  "title": "晓晓呀 KTV v1.9.47（正式版）",
+  "apkUrl": "https://github.com/redhatlxg/xiaoxiao-ktv-download/releases/download/v1.9.47/xiaoxiao-ktv-release.apk",
   "apkName": "xiaoxiao-ktv-release.apk",
-  "sha256": "a85d389675678bf9375e2985447fb13e73e66694ff8a26f8b3e6c6cad515c206",
-  "releaseNotes": "晓晓呀 KTV v1.9.46（versionCode 126，正式版）：修复「有些歌曲不能播放并提示版本停用公告」——旧 KTV 取址源统一返回的停用公告视频（1085.ts，约 68 秒）已在源仓库、旧源取址、缓存复用与文件校验多层过滤，旧源检测到公告后冷却 30 分钟；接入 Kotlin 原生 SongSourceRepository，首选哔哩哔哩免登录高清 MV 源（WBI 搜索 + 设备指纹 Cookie，自动排除付费/充电/需授权内容，仅接受 ≥720P 单文件 MP4，有 1080P 优先 1080P，拿不到高清直接跳过；下载带 Referer/UA 防盗链并支持多连接分段续传）；设置 → 播放设置新增「开机自动启动」开关；支持 mkv / yc / m2ts / webm / rmvb 等常见音视频格式并兼容查找旧扩展名缓存；新增每机独立设备身份与风控自动轮换、token 缓存、请求节流等防封能力。本版与 v1.9.30/v1.9.31/v1.9.33/v1.9.35/v1.9.39/v1.9.44/v1.9.45 同签名，可直接覆盖升级；v1.9.29 及更早版本因证书不同请先卸载旧版再安装。电视端 SHA-256：a85d389675678bf9375e2985447fb13e73e66694ff8a26f8b3e6c6cad515c206"
+  "sha256": "0b6268eaf0a16270b6785c12294ab6bef82e41165ed12a9cf9a0d6e545e7866f",
+  "mirrors": [
+    "https://gh-proxy.com/",
+    "https://ghproxy.net/",
+    "https://ghfast.top/",
+    "https://github.moeyy.xyz/"
+  ],
+  "releaseNotes": "晓晓呀 KTV v1.9.47（versionCode 127，正式版）：下载提速——启动后台预热 B 站会话并把 WBI 密钥持久化，B 站接口超时缩短、只发一次取流请求、排除录音棚/无损/歌单等伪 MV，无高清 MV 时 5 分钟负缓存并快速失败；旧 KTV 源检测到停用公告立即全局冷却 30 分钟并短路，不再逐个源白等；下载阶段大文件 12 连接并行、分段轮换备用 CDN、失败自动换候选，有字节即显示 ≥1%，0% 时显示「正在解析高清MV源…/正在连接服务器…」。应用内更新国内加速：检查更新对直连 + jsDelivr + 多个 GitHub 加速镜像并发竞速；下载安装包对直连 + 镜像测速后镜像优先，支持 Range 时 8 连接并行下载，逐节点 SHA-256/包名校验失败自动换节点。本版与 v1.9.30/v1.9.31/v1.9.33/v1.9.35/v1.9.39/v1.9.44/v1.9.45/v1.9.46 同签名，可直接覆盖升级；v1.9.29 及更早版本因证书不同请先卸载旧版再安装。电视端 SHA-256：0b6268eaf0a16270b6785c12294ab6bef82e41165ed12a9cf9a0d6e545e7866f"
 }
