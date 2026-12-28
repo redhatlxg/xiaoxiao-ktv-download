@@ -1,16 +1,16 @@
 {
   "available": true,
-  "version": "1.9.47",
-  "versionCode": 127,
-  "title": "晓晓呀 KTV v1.9.47（正式版）",
-  "apkUrl": "https://github.com/redhatlxg/xiaoxiao-ktv-download/releases/download/v1.9.47/xiaoxiao-ktv-release.apk",
+  "version": "1.9.53",
+  "versionCode": 134,
+  "title": "晓晓呀 KTV v1.9.53（最终正式版）",
+  "apkUrl": "https://github.com/redhatlxg/xiaoxiao-ktv-download/releases/download/v1.9.53/xiaoxiao-ktv-release.apk",
   "apkName": "xiaoxiao-ktv-release.apk",
-  "sha256": "0b6268eaf0a16270b6785c12294ab6bef82e41165ed12a9cf9a0d6e545e7866f",
+  "sha256": "8f2481404e356b305ab506d31b207e7f48e38d1248d3ad60cbca2fc9598beaa6",
   "mirrors": [
     "https://gh-proxy.com/",
     "https://ghproxy.net/",
     "https://ghfast.top/",
     "https://github.moeyy.xyz/"
   ],
-  "releaseNotes": "晓晓呀 KTV v1.9.47（versionCode 127，正式版）：下载提速——启动后台预热 B 站会话并把 WBI 密钥持久化，B 站接口超时缩短、只发一次取流请求、排除录音棚/无损/歌单等伪 MV，无高清 MV 时 5 分钟负缓存并快速失败；旧 KTV 源检测到停用公告立即全局冷却 30 分钟并短路，不再逐个源白等；下载阶段大文件 12 连接并行、分段轮换备用 CDN、失败自动换候选，有字节即显示 ≥1%，0% 时显示「正在解析高清MV源…/正在连接服务器…」。应用内更新国内加速：检查更新对直连 + jsDelivr + 多个 GitHub 加速镜像并发竞速；下载安装包对直连 + 镜像测速后镜像优先，支持 Range 时 8 连接并行下载，逐节点 SHA-256/包名校验失败自动换节点。本版与 v1.9.30/v1.9.31/v1.9.33/v1.9.35/v1.9.39/v1.9.44/v1.9.45/v1.9.46 同签名，可直接覆盖升级；v1.9.29 及更早版本因证书不同请先卸载旧版再安装。电视端 SHA-256：0b6268eaf0a16270b6785c12294ab6bef82e41165ed12a9cf9a0d6e545e7866f"
+  "releaseNotes": "晓晓呀 KTV v1.9.53（versionCode 134，最终正式版）：曲库扩至 70 万首 MV（700,452 首）并新增 MV 热歌榜与 6 个语种 MV 榜；默认遮挡 MV 四角平台台标、电视台标、广告与版权水印（设置 → 播放设置 →「隐藏台标与广告水印」可关闭）；歌星头像与排序重建（真实头像 + 热度排序 + 分类）；酷狗/咪咕/网易云/B 站多源 MV、HLS 下载、断点续传、在线搜歌兜底；源接口自动检测换源、远程 sources.json 与防封限速/错峰。与 v1.9.30–v1.9.47 同签名可直接覆盖升级。电视端 SHA-256：8f2481404e356b305ab506d31b207e7f48e38d1248d3ad60cbca2fc9598beaa6"
 }
