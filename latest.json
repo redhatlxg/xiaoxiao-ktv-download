@@ -1,16 +1,16 @@
 {
   "available": true,
-  "version": "1.9.53",
-  "versionCode": 134,
-  "title": "晓晓呀 KTV v1.9.53（最终正式版）",
-  "apkUrl": "https://github.com/redhatlxg/xiaoxiao-ktv-download/releases/download/v1.9.53/xiaoxiao-ktv-release.apk",
+  "version": "1.9.70",
+  "versionCode": 151,
+  "title": "晓晓呀 KTV v1.9.70（最终正式版）",
+  "apkUrl": "https://github.com/redhatlxg/xiaoxiao-ktv-download/releases/download/v1.9.70/xiaoxiao-ktv-release.apk",
   "apkName": "xiaoxiao-ktv-release.apk",
-  "sha256": "8f2481404e356b305ab506d31b207e7f48e38d1248d3ad60cbca2fc9598beaa6",
+  "sha256": "ee859c4ec91759b92b29661955bb35ed0d47aaeb8a59cb2651799c4aaea00cf7",
   "mirrors": [
     "https://gh-proxy.com/",
     "https://ghproxy.net/",
     "https://ghfast.top/",
     "https://github.moeyy.xyz/"
   ],
-  "releaseNotes": "晓晓呀 KTV v1.9.53（versionCode 134，最终正式版）：曲库扩至 70 万首 MV（700,452 首）并新增 MV 热歌榜与 6 个语种 MV 榜；默认遮挡 MV 四角平台台标、电视台标、广告与版权水印（设置 → 播放设置 →「隐藏台标与广告水印」可关闭）；歌星头像与排序重建（真实头像 + 热度排序 + 分类）；酷狗/咪咕/网易云/B 站多源 MV、HLS 下载、断点续传、在线搜歌兜底；源接口自动检测换源、远程 sources.json 与防封限速/错峰。与 v1.9.30–v1.9.47 同签名可直接覆盖升级。电视端 SHA-256：8f2481404e356b305ab506d31b207e7f48e38d1248d3ad60cbca2fc9598beaa6"
+  "releaseNotes": "晓晓呀 KTV v1.9.70（versionCode 151，最终正式版）：移除整套 NAS/网盘；智能消音伴奏（全曲库本地合成消音 WAV、整首完整后原子发布、主视频仅伴奏就绪后静音、失败/超时自动切回原唱不静音、响度对齐原曲无杂音）；专业调音台（原唱/伴唱、音调 -5..+5、人声/重低音预设）；KTV 大字歌词 + 在线歌词（5 行 KTV 滚动、KTV版 MV 避让）；智能画面自适应（只裁对称黑框、不裁字幕歌词、不拉伸）；手机旋转自动全屏、全屏返回保持；内置精选 MV 曲库 83,932 首，每 15 天自动更新。与 v1.9.30–v1.9.63 同签名可直接覆盖升级。电视端 SHA-256：ee859c4ec91759b92b29661955bb35ed0d47aaeb8a59cb2651799c4aaea00cf7"
 }
